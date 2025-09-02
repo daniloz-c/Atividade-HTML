@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de novos materiais de aula</title>
+</head>
+<body>
+    <section style="width: 30%; border: 2px solid #000;">
+        <h1>Cadastro de novos materiais de aula</h1>
+        <fieldset>
+            <legend>Lista de materiais já cadastrados</legend>
+            <ol>
+                <li>Lápis</li>
+                <li>Caneta</li>
+                <li>Papel</li>
+                <li>Tesoura</li>
+            </ol>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Cadastrar novo material</legend>
+            <form action="">
+                <table>
+                    <input type="text" id="nome" placeholder="Nome">
+                    <br>
+                    <input type="text" id="preco" placeholder="Preço">
+                    <br>
+                    <label for="Qualidade">Qualidade:</label>
+                    <input type="number" id="qualidade">
+                    <br>
+                    <label for="Devolucao">Devolução:</label>
+                    <input type="radio" name="DevolucaoSimOuNao">Sim
+                    <input type="radio" name="DevolucaoSimOuNao">Não
+                    <br>
+                    <input type="submit" value="Limpar">
+                    <input type="reset" value="Cadastrar">
+                </table>
+            </form>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Dados do último material cadastrado</legend>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <td>Lápis</td>
+                    </tr>
+                    <tr>
+                        <th>Preço</th>
+                        <td>R$ 12,30</td>
+                    </tr>
+                    <tr>
+                        <th>Quantidade</th>
+                        <td>200</td>
+                    </tr>
+                    <tr>
+                        <th>Devolução</th>
+                        <td>Sim</td>
+                    </tr>
+                </thead>
+            </table>
+        </fieldset>
+    </section>
+</body>
+</html>
